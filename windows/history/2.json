@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.2.0",
+  "build": 2,
+  "date": "2026-12-30T19:16:52Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.2.0",
+      "build": 2,
+      "date": "2026-12-30T19:16:52Z",
+      "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
+    },
+    {
+      "version": "0.1.0",
+      "build": 1.0,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "a9e128e6e9e5506f306df0ddb2afa4435396df2717600f78b526978aba4a45e9",
+      "s": 15942936,
+      "z": 15040639
+    },
+    {
+      "p": "version.json",
+      "h": "6dc1fc371c8d13e2b1ee4643f8ab8b876f1cc59953ff896f7764389589b9e608",
+      "s": 59,
+      "z": 81
+    }
+  ]
+}
