@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.5.0",
+  "build": 5,
+  "date": "2026-12-30T22:15:02Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.5.0",
+      "build": 5,
+      "date": "2026-12-30T22:15:02Z",
+      "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
+    },
+    {
+      "version": "0.4.0",
+      "build": 4.0,
+      "date": "2026-12-30T20:31:09Z",
+      "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
+    },
+    {
+      "version": "0.3.0",
+      "build": 3.0,
+      "date": "2026-12-30T19:21:03Z",
+      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
+    },
+    {
+      "version": "0.2.0",
+      "build": 2.0,
+      "date": "2026-12-30T19:16:52Z",
+      "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
+    },
+    {
+      "version": "0.1.0",
+      "build": 1.0,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "fd1935a49627b6288f16ea2241f544b83c2bedf37dc36065b36a2ab864023eb2",
+      "s": 18295156,
+      "z": 17149605
+    },
+    {
+      "p": "version.json",
+      "h": "84afded6b4d0b25ccf4393fb8f542af6adcb93a2c2db226a8a9c6217d9269115",
+      "s": 59,
+      "z": 81
+    }
+  ]
+}

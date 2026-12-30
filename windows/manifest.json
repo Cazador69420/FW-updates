@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.4.0",
-  "build": 4,
-  "date": "2026-12-30T20:31:09Z",
+  "version": "0.5.0",
+  "build": 5,
+  "date": "2026-12-30T22:15:02Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.5.0",
+      "build": 5,
+      "date": "2026-12-30T22:15:02Z",
+      "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
+    },
+    {
       "version": "0.4.0",
-      "build": 4,
+      "build": 4.0,
       "date": "2026-12-30T20:31:09Z",
       "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
     },
@@ -45,13 +51,13 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "6c0fd53e4cc4bc14dbf8f541cb24f11535f73d4e34a98ef75e7570b1c95a443b",
-      "s": 16384260,
-      "z": 15466063
+      "h": "fd1935a49627b6288f16ea2241f544b83c2bedf37dc36065b36a2ab864023eb2",
+      "s": 18295156,
+      "z": 17149605
     },
     {
       "p": "version.json",
-      "h": "232dc9612df34c81317c29e72f1742cb0f7ba7bec8a2a92162bccea901825990",
+      "h": "84afded6b4d0b25ccf4393fb8f542af6adcb93a2c2db226a8a9c6217d9269115",
       "s": 59,
       "z": 81
     }
