@@ -1,0 +1,42 @@
+UqhW66L99Ed4Op/WW4qoW0v2AmKmC/caq4nAK0X2kMcqgOrzryKYB5lyAxperXyVT5DiI1e1Yc3dLQbHLaj1rGyHLbC0UJqQuayU0PXZ9W1f6JLvfVQTM2VutbC7gEL+jb80tq42VAD0XVT7r9PUxv6r5M8BbUojnQwywr0kMfCkgy+AZCVpvGzmLMIoEy3YXWItjaK5thhY5/QJ+1RTYIfsUUQTxEAlO22JLc6nOE9prasMolywmM0DXyTKfBiaLBEMbESow76lubvV9Y8/qfJBF/HNZZbCdj2sHWdYIoa0LaoVCrUItHMDs6sz1d+fJLvorjhuEBUfQLS8pVgnvFPJq9rQIgQ6C0NjhJQ56tW1jlPaK73fe+mwcaVZwbVjwbTHX4OBjxKKUXYCZC4oexbz78ZCumgPFLRp3sQx4YlJHXXuZhv73OCvU2VPnZV/AAAtO0I4s351OGsg3s6L8+fj5zJIiowz5DAuDx3uTn+bTLYQDPWgUXW23N9S/XGCTfGxEdIS8iRjxnKifw3gIvUrmpw0jZr1s6kHxwfz8dUbJhk2SIzT/3BasDXjsQDQYNexGR6Cbsu4U0Vu5oqrwKORTQPrmqiPP0xJTjLKHMwx11hTsMabST9GTjXfiNGKZqG9ysDY6aifwQhQXX1FfPkLq4r6xkG2Y/HZyZKDGX0=
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.1.0",
+  "build": 1,
+  "date": "2026-12-30T19:00:15Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.1.0",
+      "build": 1,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "2a28d4a260ec67e5543fed10cf76ca36a1f7797dea713cb9bcd2e5cd391bf174",
+      "s": 14784676,
+      "z": 14193878
+    },
+    {
+      "p": "version.json",
+      "h": "1487a1e46b749de9d367f003b3ba9e0399f23c48a16613a7049e6fb2d0e0baa2",
+      "s": 59,
+      "z": 81
+    }
+  ]
+}

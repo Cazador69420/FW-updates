@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.1.0",
+  "build": 1,
+  "date": "2026-12-30T19:00:15Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.1.0",
+      "build": 1,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "2a28d4a260ec67e5543fed10cf76ca36a1f7797dea713cb9bcd2e5cd391bf174",
+      "s": 14784676,
+      "z": 14193878
+    },
+    {
+      "p": "version.json",
+      "h": "1487a1e46b749de9d367f003b3ba9e0399f23c48a16613a7049e6fb2d0e0baa2",
+      "s": 59,
+      "z": 81
+    }
+  ]
+}
