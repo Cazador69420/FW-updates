@@ -1,0 +1,54 @@
+ipIXlJXuzZOHIH7TkfhBCIwon0p9momMa1xAKw1lun1rKiIMDabB1H6tgiOzGkywQlWOiB7sCnaLiGygj/LXirPXboTJnldOiuPNWdxXid3kVWcx5JV5x5/2L491uG+8IPIali2+he7EjR40G0aWEdXtwgQ/Rec0F+Vkk5+PfnY04jrMk+L3uChGnJZy2NtUG8B07/XrvKGtyEROmI4fF1+w++nJRav8A/bBECm0WrJM51HvpBr/7whHOvXC+jo4HCdF8CMAZKSOKSdnHTRNYZ+CvwKg8LPlUFzVNODXvBYQ8RQ1D2so+mAdSp0SagToBunHvxP8PwIyAjyBEG5KLaEdVK0a8KBiNr6myoCsjLHPv7TN4PFeuo2UystBV5doxhawpfxAGTd1noBAeTZJ3ddWBWOv1lX5ytaHQLMiByrdCkUTM/wwDvXA+KUIEu8Ovlds15jHz1VnGfYfxA58uMmLodavmEy3sIVXk0sipl2LfLguDzJJpQnwHmY3zJa2Acqf1sLtCtj6NA850FK54wyt+V7b6XYxYu2YkkI8Rt/EZ5W9nwCKTVHM2HKuuoyGVCTJw+e+QTfIyKawNrQIBJ1yHOUVoakkPb+gPUZ4sxgGiEeeAueue72Dw40kYfQT1dhHoKcLgi8xFiCiuXbwrsKevUki4Q3mzL+xw50WSdQ=
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.3.0",
+  "build": 3,
+  "date": "2026-12-30T19:21:03Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.3.0",
+      "build": 3,
+      "date": "2026-12-30T19:21:03Z",
+      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
+    },
+    {
+      "version": "0.2.0",
+      "build": 2.0,
+      "date": "2026-12-30T19:16:52Z",
+      "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
+    },
+    {
+      "version": "0.1.0",
+      "build": 1.0,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "cf080e118ed949d4768565eb5f5779c56da23ee6fb065a5be65606cbd4ab1e84",
+      "s": 15967556,
+      "z": 15045485
+    },
+    {
+      "p": "version.json",
+      "h": "bdf8afe37644dc93aae3625cdcd9e9d4392543ad2c671f37a0347b124a689337",
+      "s": 59,
+      "z": 81
+    }
+  ]
+}

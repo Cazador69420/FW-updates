@@ -1,19 +1,25 @@
-A1B9flUEsZSZCRFXr9rAucZtRag6j0HWfQeWdHrVb0Aa07kN5+olp0j55hE++9+ULGXi2jc6Ioe66/5L7fMoLnw3uDswT2ubIkyLVyc2GqeYbBtmv1n6B7W6bXNWMkwWbhPGfyw+0K+AxNqAl1MpxdgieLmy7bZjyMEa+5K7OG6VSTieVbFq2X/oGILBnkO8LoiT82IsHpBLckZ6QK9wFZsH1ap93LyMonLv8tByO33c+m5eYxZEXmLlSoJJds+rTfL2xowK4Eh1F2yDaRsXx3+nOoNENokNaLeuWNDgRlx/OWlQKkHzbx4AKmiv23KftQbF44pEVd4r4iGOH6E+Ov+zBm9eVpuejE2aAsoEMQ4AptGK6C9t8LaQxJmjcTECU2T1kY+eENWOyT2d590eH9ECaV1KcpeXrfxZqUuzuek5CSjiMf5+8UlPnJB7gYFp9mWKFmsgQ3/3E126OmLLswoqvAPRN8Eq7N0/hYhDvHoTORnoyONcq/CZDmHP7HWR22MQCX2uwYWFT1RSdLOdta8EdDKSMLhr7tbUNPzIYKSJGGCndYpm9380FVaHmxUWoRhgKROcLpKXXy2Y8atjl0yoxWVFVwN+0k1AE8/nQ98isSD7NWNp4ywvs2FwQwPYoCVqTsUSjcy1mfZvP8BfShvChBqejCpD+fFfLKeH2SM=
+ipIXlJXuzZOHIH7TkfhBCIwon0p9momMa1xAKw1lun1rKiIMDabB1H6tgiOzGkywQlWOiB7sCnaLiGygj/LXirPXboTJnldOiuPNWdxXid3kVWcx5JV5x5/2L491uG+8IPIali2+he7EjR40G0aWEdXtwgQ/Rec0F+Vkk5+PfnY04jrMk+L3uChGnJZy2NtUG8B07/XrvKGtyEROmI4fF1+w++nJRav8A/bBECm0WrJM51HvpBr/7whHOvXC+jo4HCdF8CMAZKSOKSdnHTRNYZ+CvwKg8LPlUFzVNODXvBYQ8RQ1D2so+mAdSp0SagToBunHvxP8PwIyAjyBEG5KLaEdVK0a8KBiNr6myoCsjLHPv7TN4PFeuo2UystBV5doxhawpfxAGTd1noBAeTZJ3ddWBWOv1lX5ytaHQLMiByrdCkUTM/wwDvXA+KUIEu8Ovlds15jHz1VnGfYfxA58uMmLodavmEy3sIVXk0sipl2LfLguDzJJpQnwHmY3zJa2Acqf1sLtCtj6NA850FK54wyt+V7b6XYxYu2YkkI8Rt/EZ5W9nwCKTVHM2HKuuoyGVCTJw+e+QTfIyKawNrQIBJ1yHOUVoakkPb+gPUZ4sxgGiEeeAueue72Dw40kYfQT1dhHoKcLgi8xFiCiuXbwrsKevUki4Q3mzL+xw50WSdQ=
 {
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.2.0",
-  "build": 2,
-  "date": "2026-12-30T19:16:52Z",
+  "version": "0.3.0",
+  "build": 3,
+  "date": "2026-12-30T19:21:03Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.3.0",
+      "build": 3,
+      "date": "2026-12-30T19:21:03Z",
+      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
+    },
+    {
       "version": "0.2.0",
-      "build": 2,
+      "build": 2.0,
       "date": "2026-12-30T19:16:52Z",
       "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
     },
@@ -34,13 +40,13 @@ A1B9flUEsZSZCRFXr9rAucZtRag6j0HWfQeWdHrVb0Aa07kN5+olp0j55hE++9+ULGXi2jc6Ioe66/5L
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "a9e128e6e9e5506f306df0ddb2afa4435396df2717600f78b526978aba4a45e9",
-      "s": 15942936,
-      "z": 15040639
+      "h": "cf080e118ed949d4768565eb5f5779c56da23ee6fb065a5be65606cbd4ab1e84",
+      "s": 15967556,
+      "z": 15045485
     },
     {
       "p": "version.json",
-      "h": "6dc1fc371c8d13e2b1ee4643f8ab8b876f1cc59953ff896f7764389589b9e608",
+      "h": "bdf8afe37644dc93aae3625cdcd9e9d4392543ad2c671f37a0347b124a689337",
       "s": 59,
       "z": 81
     }
