@@ -1,0 +1,60 @@
+T4tkpzBPCE4qqrkxH2dCkZMB1D3hOjMmTwV1SZTpQSTQUBqbYMTkf2h7Dgm8OJGV9fjlSRQY/ip/8LeK0+xZbSwgxF77nvsaXwtUMzG8V/enmf9Jgi/2KJkab1OdcatSBZ6g/jzAcDcVtRer7e/bRCw8olyvzNM2/841jxFqCB35whdyEP50st3Lgjj9fwJ4Vx537BIXIzxCb3fCaCZDzir1f82BsBjVikq+vV1T0XaTtCVGVyQJv11sHdGk0y3r46iTB9wn4wmJB8bxpxQefBOiosDNbvvo+AKACgjg/5aLV3dUVVHq2hU0rZG2m+IE/s/yoDdvldso9e64xtiHuZQ6Ulvalox1g20dP6+HrdeuhFEugEuVA19gAyxjdsx8kl7OIH84zZ8n7xwUI0yb+w3mneDnoBfMzjCS6k+jxOTpjgj9H1pf2z+HhMW78qG8h+ThWoKxvY6GZ6u3hWnb1NWmneUbRU/K7EGP/e9dBUGbESyZRuHTxsElToG795Q0GVg2XK4w49ffHRPXi4KBQL2UMwEvzsiOOS3tyq16B7oWgId5j6yoPr5yLRgOu3rwzX5JOMtrJg7x8/GiVtJlU7b0jnGvd8nMNm4mmZ2nwq23ak0Tq7I+FH9QGsYOhW4qyRkVrxA+nQDJFGFSbZfXGgyQ+kB0ojbuqaZq06S5bc4=
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.4.0",
+  "build": 4,
+  "date": "2026-12-30T20:31:09Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.4.0",
+      "build": 4,
+      "date": "2026-12-30T20:31:09Z",
+      "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
+    },
+    {
+      "version": "0.3.0",
+      "build": 3.0,
+      "date": "2026-12-30T19:21:03Z",
+      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
+    },
+    {
+      "version": "0.2.0",
+      "build": 2.0,
+      "date": "2026-12-30T19:16:52Z",
+      "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
+    },
+    {
+      "version": "0.1.0",
+      "build": 1.0,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "6c0fd53e4cc4bc14dbf8f541cb24f11535f73d4e34a98ef75e7570b1c95a443b",
+      "s": 16384260,
+      "z": 15466063
+    },
+    {
+      "p": "version.json",
+      "h": "232dc9612df34c81317c29e72f1742cb0f7ba7bec8a2a92162bccea901825990",
+      "s": 59,
+      "z": 81
+    }
+  ]
+}
