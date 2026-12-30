@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.5.0",
-  "build": 5,
-  "date": "2026-12-30T22:15:02Z",
+  "version": "0.6.0",
+  "build": 6,
+  "date": "2026-12-30T22:50:46Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.6.0",
+      "build": 6,
+      "date": "2026-12-30T22:50:46Z",
+      "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
+    },
+    {
       "version": "0.5.0",
-      "build": 5,
+      "build": 5.0,
       "date": "2026-12-30T22:15:02Z",
       "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
     },
@@ -51,13 +57,13 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "fd1935a49627b6288f16ea2241f544b83c2bedf37dc36065b36a2ab864023eb2",
-      "s": 18295156,
-      "z": 17149605
+      "h": "2302bd5e19aaa9923cf5b4142f78aba228c4a67916620104fc9278124f54251d",
+      "s": 18536496,
+      "z": 17393372
     },
     {
       "p": "version.json",
-      "h": "84afded6b4d0b25ccf4393fb8f542af6adcb93a2c2db226a8a9c6217d9269115",
+      "h": "4e8e7eccec271f125491d35bb568cbc4eec26c3d2b7a07b2e61287bc4b1501cc",
       "s": 59,
       "z": 81
     }
