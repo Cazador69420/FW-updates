@@ -1,19 +1,25 @@
-jhg2tIoS8SltfhhH72RqG5NQpXjM7OdjmZNFROdMq9CrBBOlJudzRFHcBA82mqwvuB1ixmjSKGiD4X/2Is3DIN0y2GFVsoEzi7HRNmgFoxXLmMCMvliMgJBPLCY1rVAVg7lzirLTq9w13a7DbNEL9jQd7Od7SP9ib5x3EudzI7TOiZSyxuhEGJxYBn+v8juy8yC3zvc3dCKxdYSaZfobcQ1cYChxI7gMWqwJFhBeSXLG+IEhBqaf3QWs+l21VqJ+f0LIO5272DQ5/rvjJRdenZn5opnzzsGCcgDHj9oukkuDkbH0rPDw4s45ebMl1pS2dJW5mXWPefrLDQDYj0CT0hC3kQCjPA3vNu17cTYdVtONwMp3I/Tfq+cVlUSP8+baB4lYDxEdF3418N5R4uotuYVxrGOgEFZI4DbfDro1wYNLNZngYVEXuuUJk1wygRoMF75yvvhXNzF+E6KYbYh+Lc8a+DRQUtAUUnKERdw67fqObia2lalnPc4Fi9K4RhP4qeg4lCOdJsZ0GMDUS85O5AIjWSP7i4TlhRPninyUOjWozpQPbIXTTOh1EFQzuC6nB9E/7OoE6xuwnh8rs211Qz8za4KZ8mqkf3T3jSKdchxlmJ6Bm6/FLJ7ZdU2ygt8ni+9P4Rv4opccPpAag41JTsdnNeIHdAkdG9gGzBO4rtE=
+mNaODKLMveA9lOwkqFaY77puXnfZ2r4RQsVNgc6/KaCTTwHPKQase/glEdM3dz5F5imCdNc14dVzzNsXP3LSHgM18zeCwULfaYy+C0ockBjTeObAxy4AAbxnNXSbz/3oUPj6kJc+PSZcNVRQ+XzghdZEzkSrMg5PAPo/655Z+YnAu1JCWc6PZWhsfgoq4rP2i1LyIemmDuPdL0OJ8EqmLyR0Qbis7IpgMOZdvKnAtl4ppt1MLpmyIFMqWH66fMuz1L4LG44yr8e8VBSkt2PJwdv6TNei5KtMxXvcbp3bc4pv4KXLV4dFtytFFBhE1TmVHKk/KzJA1Lem+GgRGlYgJu1Cqr04leFd//rv6tf9e3bv3bf7gFEVOiNn5lEG/aSUoh/lMnve2CW2hLIxVnz9NWl+7loA9dbhu9i4uv8xmIbhVvMovZESpfkn126gmt1/89MSd16frdDLaWPeu/ExJMgQOGvJOBeTlxjfVvw6/JFNODX4mvO/RnWzazTj3yc5ZEVZ9PKJyKoKF6Gir062V5hqH2YSyQc5TFWoVilPm51ECkUBXZeNm+sM/D/7fj5+gGSaYZu5lQhMAt3OsYp5M6W9zAb2YNlIYBE+GIR0xdNdtGKrv0kFMKMCG06/4uygX9hV0SuWewxCWFmhs22cdhv7P9fhHmCRPYyuLUwPyq0=
 {
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.6.0",
-  "build": 6,
-  "date": "2026-12-30T22:50:46Z",
+  "version": "0.6.1",
+  "build": 7,
+  "date": "2026-12-31T23:36:26Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.6.1",
+      "build": 7,
+      "date": "2026-12-31T23:36:26Z",
+      "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
+    },
+    {
       "version": "0.6.0",
-      "build": 6,
+      "build": 6.0,
       "date": "2026-12-30T22:50:46Z",
       "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
     },
@@ -58,13 +64,13 @@ jhg2tIoS8SltfhhH72RqG5NQpXjM7OdjmZNFROdMq9CrBBOlJudzRFHcBA82mqwvuB1ixmjSKGiD4X/2
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "2302bd5e19aaa9923cf5b4142f78aba228c4a67916620104fc9278124f54251d",
-      "s": 18536496,
-      "z": 17393372
+      "h": "69fd2b843cf9e009f3d588f66a489795dd1d84e7a6f6c84814653f2be097ae39",
+      "s": 18540544,
+      "z": 17397404
     },
     {
       "p": "version.json",
-      "h": "4e8e7eccec271f125491d35bb568cbc4eec26c3d2b7a07b2e61287bc4b1501cc",
+      "h": "184e495779b7591d5e70cdb50505be72aa1476dcc973618587c0203522cd06d0",
       "s": 59,
       "z": 81
     }

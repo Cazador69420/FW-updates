@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.6.0",
-  "build": 6,
-  "date": "2026-12-30T22:50:46Z",
+  "version": "0.6.1",
+  "build": 7,
+  "date": "2026-12-31T23:36:26Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.6.1",
+      "build": 7,
+      "date": "2026-12-31T23:36:26Z",
+      "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
+    },
+    {
       "version": "0.6.0",
-      "build": 6,
+      "build": 6.0,
       "date": "2026-12-30T22:50:46Z",
       "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
     },
@@ -57,13 +63,13 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "2302bd5e19aaa9923cf5b4142f78aba228c4a67916620104fc9278124f54251d",
-      "s": 18536496,
-      "z": 17393372
+      "h": "69fd2b843cf9e009f3d588f66a489795dd1d84e7a6f6c84814653f2be097ae39",
+      "s": 18540544,
+      "z": 17397404
     },
     {
       "p": "version.json",
-      "h": "4e8e7eccec271f125491d35bb568cbc4eec26c3d2b7a07b2e61287bc4b1501cc",
+      "h": "184e495779b7591d5e70cdb50505be72aa1476dcc973618587c0203522cd06d0",
       "s": 59,
       "z": 81
     }
