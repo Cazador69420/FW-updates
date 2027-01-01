@@ -1,19 +1,25 @@
-bg+2xqgqY8iqoO7/ahtq8EzUHqZvQQV17EYCLFXyVnqwlXSe1qQSX6hT+mm0k+1YmxwQJU1ZYL3vTbyRWnGKLObXWkQ7TD7xlkqRLIBN+6SxJ3IJj0qzTEFSgtGIB+T5HieJCuK/gzHIk1b1B7i0CxZ/AkFQVDe+AASdu1Akm+rvxAQRXz+u7CV/PmSF/eo31RlPLduGwrAgtULz0rdeA0qJHSS9AchFZ0vsFPUwkRy4qTidOjbksef9QIHubU+mzVAC8MQv9SkZBgI2eRqRDEA9qKbvcvCuDFCbSRwJKjDqOoVYnJYJVf1QxAkCZEmFdSKwktUXaTgtign7LtSUFYwrDO/928gwmkOwaCsUKi9epyXO/DrHrcdhnMOAEd7zvDXS27w5F1zy4SpvadVg/8mjR4q5MaUC679WAgr7RK9Fhp5hCDxY4NRrjnsYAcHRhu0RZoqu8V9sbOTIgmkxQDFZzIWsnEBq+uD1LxMJCBofo/U1fv/aRKLZrpNEBxcdxXuNMjIt2WXOyq/NGzlwcS25jmpJQObrYvjDXeD34FU1OOYNSDD5qGMUv3hzNt/LvshnYwCLCIKqgWhGGfXO0u0C/Q9DIqxDo2PC8ReNSYeQKPZLwR2UaJPDir9DnNd2qvtBlmbOvqJXWx1mk3WHtngy/Tc9Mqo2xIfJjsC2rDA=
+Y9R/pNhAlbK2qSbm9OagoMH4R9iZjV+fHCT0wDpNdY+lOJTlOo3j0gzACE9G6mKNPbYG1DEc2nVQz2xO8cWlxJrjuLyZtapwRlkyeBysAJvzQqUyux9f3ZBxu9Lv3deRbfy+yTsrYADk47RBiFkebopKL3oFzVb7mYG7+Dfbiq2636w5GtCFXdgKedZxQiT5MaWbsFqIi0d3xusBBv5gtml3QIzX9K7iggeOG/ts2CNMJ/XINuLvv8XfDQCNUyXQVR+rwlQkaBhrKreNyPxSgTaaAGffW43/W3Sxgf0pzCnatTShFPp+1/GNidFeDEjyADAhTSVKWRIfa7jFAtj+VMH6iMPHHF+Vpcs4sdFHwE72sELIphbiyHGe2T9drTBzET+h8fmUp3f5k6kB34MdMgEVOiciJGjlg6VCqt2vEqPX7qji9aQhgu7DfPYledt05tu38fDXceaEUl4WfK/4pwaJHDVqr52IDU8TJ1cbfWD4B2ZDflrnShiiMKYi+LY+E6AMWh21l/WQP8TUcdU6V8FyCQmdVOWJ8F4USc/YLUPQzHsxU5Mktxl0exrrxFVnTm+QWSlAPYYvSwxIUOpM8yZ/Ma4bXMemRCHnhBUCyPs5+G/KJ4YmlWqQsZrPhnPlxKR6nAJqaum/CRDW0UPGk1plonU46HpZ/sIMjqEd53I=
 {
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.7.1",
-  "build": 9,
-  "date": "2027-01-01T00:35:38Z",
+  "version": "0.7.2",
+  "build": 10,
+  "date": "2027-01-01T00:55:00Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.7.2",
+      "build": 10,
+      "date": "2027-01-01T00:55:00Z",
+      "text": "A friend's aquarium now marks every fish you haven't caught yet, and can show only those."
+    },
+    {
       "version": "0.7.1",
-      "build": 9,
+      "build": 9.0,
       "date": "2027-01-01T00:35:38Z",
       "text": "Fish from each other's boats: pull up alongside a friend and press E to go aboard, or pick their boat on the Play with friends page."
     },
@@ -76,15 +82,15 @@ bg+2xqgqY8iqoO7/ahtq8EzUHqZvQQV17EYCLFXyVnqwlXSe1qQSX6hT+mm0k+1YmxwQJU1ZYL3vTbyR
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "5339deaec59afb4e4c3372ad3e99ace231aae1764507edeef4ca35f17a0eaa30",
-      "s": 18547168,
-      "z": 17405041
+      "h": "2e8e990f0ec72963bdc2e610ff4c31f4247e3c701a6aa490e65dfa6f420940a5",
+      "s": 18547968,
+      "z": 17406514
     },
     {
       "p": "version.json",
-      "h": "f5c232a3f736dd65c6edab9704f42345180629318e58cd78b21e7655882b0ce2",
-      "s": 59,
-      "z": 81
+      "h": "14ab28480ca63f987336c2b5672ac656aad9f85d1e7e5a8355f131574df1a14f",
+      "s": 60,
+      "z": 82
     }
   ]
 }
