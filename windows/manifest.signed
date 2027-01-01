@@ -1,19 +1,25 @@
-orJPVPeDSBgp1PdoW8qfn8mne5b/vxUROSwPnpi1b+9tdPefVtIyKiB1Cf31c0aREOZbD8jUPQ/CHYcYMO6fJvsxNELnFgvQFi4vuy9Jn1DcSVIgm7vRUWiydzRoR9GBnZuRdcYtzYaGcY3ctodO+eHYdtt7NxzSLmoJ25ZghuiIfLEsi6oVOGiEp7eF7GkTLFeO3ntGBK9eUhHUxXb2j6UkOpiAFdKPZcA3rc0cnJOacW04sMOs/hVv3ysQDeey6B2JspicCTGWW940rqKoyrmjEvdf8kpwZCR8SUtMAAR5Ub7FicrT+5ERL7BNAZJmt+cZNuS3qH9pGkvfCj4GxRZHGGwf9ixqOXkbLWrzp71VLuG/vBMYruudRu+lPO1hrPBDV8GC3py2wYPEEBamL0SJ8lDX79ctst/svKENx3xm7fh7wUmtwevSJNcBSY7mnmqI+ZQYYdM2lhH8qgNhyasTJY5wZbSzzzkUtAK6M2NWEIYj8Mhwpte9wXS2dJuklIcShJUtX1yVI3X1EUir6Ka9BkAwofQ+q8WKzwdH8ttiFdsF+D36ETglj4T+dJHqehFX3c1Z+PozBM06IzOHU9qiXv//75unlirziva6PLHJ1DZ5xZq9v/GkskX9TqkIoBsPbCjuTKu8+vNBfKYr3KcqcIFCK7BPac19mAd3Ksk=
+rIj5qu6huTJOWsdEuzaZftx0veE2g8Y7c0AwtF0lmq5ujKIqlNNMbcjhS+p2CH/lFoHGCBLqP2VLfW+FaZ5NAunrCGuO3PkvVTZPmzo9b9Qi3x436vpc9y6a2hRq6mqzMVbwKQAojKK1LSZvW5fCelTaQipWXf/dHkEPt5VxZpnBXjlGjlTmtthuJs3eMNt/EdY64j/SjtQHLAN8aMX+K2/SD8UrBdKTdKeTqe9S04LoXuljhT+17h70Tv1Ua47K2xmRaVVUiiuo9WRaUDqgmslYg4l59WF5BwgUeBjl/6tjf2D5RPO1/t2bS6hNvb94nQ9/swjZDFjX+6O4blb7pDZv1I1mzhbFjB1FXNOJVA4OHNtNzyqUbOfFCkiuJ+/hDVbWZBJrWzXGKzu3ceo23fZeH7rGiDXXpBP6ZroPeXEeFewZD3T21hCCSXCo4kLsOM0tJvXdlGYpJNTJ6ZV05v2naBYn5n9yIjj2YlTGw+NPO9LWNZgwkrIbgjRTxc4xw70cf97d2B8poOscgTa3wBZXdRziJyL+K3on9dVn/aaXc3qpPouHpatjzakcofntOjoQCPIirp+R90pHGqYwCvixH5TYKuBvNr9SH+X+Dn4gaxkjF54vJyN54MAAJGMwJrnf1XLERydMUV6/WM4ScP3YdqDsIOKr4KDf+9bJ11I=
 {
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.10.0",
-  "build": 14,
-  "date": "2027-01-01T17:23:12Z",
+  "version": "0.11.0",
+  "build": 15,
+  "date": "2027-01-01T18:01:32Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.11.0",
+      "build": 15,
+      "date": "2027-01-01T18:01:32Z",
+      "text": "Press Host a game and it shows up in a list of open games. Others join with one press: no more addresses. Later updates download much faster."
+    },
+    {
       "version": "0.10.0",
-      "build": 14,
+      "build": 14.0,
       "date": "2027-01-01T17:23:12Z",
       "text": "New surfaces: sand, rock, wood, paint and cloth have real texture and depth. Surface depth is in Settings."
     },
@@ -106,13 +112,25 @@ orJPVPeDSBgp1PdoW8qfn8mne5b/vxUROSwPnpi1b+9tdPefVtIyKiB1Cf31c0aREOZbD8jUPQ/CHYcY
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "d091bb2770d19e19ba21d2dc7a1878e53efdeaab69f12a5105049d01b2937cab",
-      "s": 67285156,
-      "z": 59580125
+      "h": "684a1847820335d6d850c79579138b8e6341f293537d5d16628b9239b4cc653a",
+      "s": 10940160,
+      "z": 10434952
+    },
+    {
+      "p": "pictures.pck",
+      "h": "01056689e691b77f38abb995da8a2db8a68b597bc394abf40d2abf78e989d0ca",
+      "s": 10184120,
+      "z": 9391878
+    },
+    {
+      "p": "textures.pck",
+      "h": "5eff9346b41014eef4e2a2bcf1ddea9078200b41fb12ae0984ee9b102c37ce56",
+      "s": 46160268,
+      "z": 39615177
     },
     {
       "p": "version.json",
-      "h": "d708079d0d2662fd42d2ffada82d2ae4aac38a6a53995c6fe6eb31063d638184",
+      "h": "070c3c4d10d745a59f94288234a19b3c872d6d320d7224b6de277b6ae4bd97cf",
       "s": 61,
       "z": 83
     }

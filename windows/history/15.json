@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.11.0",
+  "build": 15,
+  "date": "2027-01-01T18:01:32Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.11.0",
+      "build": 15,
+      "date": "2027-01-01T18:01:32Z",
+      "text": "Press Host a game and it shows up in a list of open games. Others join with one press: no more addresses. Later updates download much faster."
+    },
+    {
+      "version": "0.10.0",
+      "build": 14.0,
+      "date": "2027-01-01T17:23:12Z",
+      "text": "New surfaces: sand, rock, wood, paint and cloth have real texture and depth. Surface depth is in Settings."
+    },
+    {
+      "version": "0.9.0",
+      "build": 13.0,
+      "date": "2027-01-01T06:37:38Z",
+      "text": "New water, fish that swim around docks, boats and rocks, line that follows your bait down, and a gauge for the line left on your reel."
+    },
+    {
+      "version": "0.8.1",
+      "build": 12.0,
+      "date": "2027-01-01T03:23:45Z",
+      "text": "Hold up a fish for your friends to see: press Tab, open your livewell and choose Hold it up."
+    },
+    {
+      "version": "0.8.0",
+      "build": 11.0,
+      "date": "2027-01-01T01:27:09Z",
+      "text": "Trade with a friend: walk up to them and press E to give or swap fish, bait, lures, hooks, leader, spare rods, reels and line, rakes and finders."
+    },
+    {
+      "version": "0.7.2",
+      "build": 10.0,
+      "date": "2027-01-01T00:55:00Z",
+      "text": "A friend's aquarium now marks every fish you haven't caught yet, and can show only those."
+    },
+    {
+      "version": "0.7.1",
+      "build": 9.0,
+      "date": "2027-01-01T00:35:38Z",
+      "text": "Fish from each other's boats: pull up alongside a friend and press E to go aboard, or pick their boat on the Play with friends page."
+    },
+    {
+      "version": "0.7.0",
+      "build": 8.0,
+      "date": "2027-01-01T00:23:17Z",
+      "text": "Friends now share one bank, and you can visit each other's aquariums at the aquarium hall. Your own money stays safe in your own save."
+    },
+    {
+      "version": "0.6.1",
+      "build": 7.0,
+      "date": "2026-12-31T23:36:26Z",
+      "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
+    },
+    {
+      "version": "0.6.0",
+      "build": 6.0,
+      "date": "2026-12-30T22:50:46Z",
+      "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
+    },
+    {
+      "version": "0.5.0",
+      "build": 5.0,
+      "date": "2026-12-30T22:15:02Z",
+      "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
+    },
+    {
+      "version": "0.4.0",
+      "build": 4.0,
+      "date": "2026-12-30T20:31:09Z",
+      "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
+    },
+    {
+      "version": "0.3.0",
+      "build": 3.0,
+      "date": "2026-12-30T19:21:03Z",
+      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
+    },
+    {
+      "version": "0.2.0",
+      "build": 2.0,
+      "date": "2026-12-30T19:16:52Z",
+      "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
+    },
+    {
+      "version": "0.1.0",
+      "build": 1.0,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "684a1847820335d6d850c79579138b8e6341f293537d5d16628b9239b4cc653a",
+      "s": 10940160,
+      "z": 10434952
+    },
+    {
+      "p": "pictures.pck",
+      "h": "01056689e691b77f38abb995da8a2db8a68b597bc394abf40d2abf78e989d0ca",
+      "s": 10184120,
+      "z": 9391878
+    },
+    {
+      "p": "textures.pck",
+      "h": "5eff9346b41014eef4e2a2bcf1ddea9078200b41fb12ae0984ee9b102c37ce56",
+      "s": 46160268,
+      "z": 39615177
+    },
+    {
+      "p": "version.json",
+      "h": "070c3c4d10d745a59f94288234a19b3c872d6d320d7224b6de277b6ae4bd97cf",
+      "s": 61,
+      "z": 83
+    }
+  ]
+}
