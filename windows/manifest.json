@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.7.0",
-  "build": 8,
-  "date": "2027-01-01T00:23:17Z",
+  "version": "0.7.1",
+  "build": 9,
+  "date": "2027-01-01T00:35:38Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.7.1",
+      "build": 9,
+      "date": "2027-01-01T00:35:38Z",
+      "text": "Fish from each other's boats: pull up alongside a friend and press E to go aboard, or pick their boat on the Play with friends page."
+    },
+    {
       "version": "0.7.0",
-      "build": 8,
+      "build": 8.0,
       "date": "2027-01-01T00:23:17Z",
       "text": "Friends now share one bank, and you can visit each other's aquariums at the aquarium hall. Your own money stays safe in your own save."
     },
@@ -69,13 +75,13 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "51c5142877eb7de2bcaedb133046444a3310f58a0ad5bac8fc088180e831ab38",
-      "s": 18545760,
-      "z": 17403659
+      "h": "5339deaec59afb4e4c3372ad3e99ace231aae1764507edeef4ca35f17a0eaa30",
+      "s": 18547168,
+      "z": 17405041
     },
     {
       "p": "version.json",
-      "h": "4466093496f92049d0127c26601e58325985b4815d18421fa4f34969e572b456",
+      "h": "f5c232a3f736dd65c6edab9704f42345180629318e58cd78b21e7655882b0ce2",
       "s": 59,
       "z": 81
     }
