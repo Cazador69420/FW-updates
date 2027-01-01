@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.8.1",
-  "build": 12,
-  "date": "2027-01-01T03:23:45Z",
+  "version": "0.9.0",
+  "build": 13,
+  "date": "2027-01-01T06:37:38Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.9.0",
+      "build": 13,
+      "date": "2027-01-01T06:37:38Z",
+      "text": "New water, fish that swim around docks, boats and rocks, line that follows your bait down, and a gauge for the line left on your reel."
+    },
+    {
       "version": "0.8.1",
-      "build": 12,
+      "build": 12.0,
       "date": "2027-01-01T03:23:45Z",
       "text": "Hold up a fish for your friends to see: press Tab, open your livewell and choose Hold it up."
     },
@@ -93,13 +99,13 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "dd134f0e3123a9c96dc3d593797971fb525e359c3943b1067757dbb9063fe8b3",
-      "s": 18565676,
-      "z": 17420638
+      "h": "6598e52d2245d45690d78ff8fcfbb4d39f47823652ddaf9bb574b5d199ec6bab",
+      "s": 18675696,
+      "z": 17518113
     },
     {
       "p": "version.json",
-      "h": "a6820436e03316942675fcffa91f4d191fed4a5274d90ef5477dafdf2eef62cf",
+      "h": "ecf5ca297d0e2a5554a2b51cebe33d4676a9095aab1f37e0cb06f26ddcf25365",
       "s": 60,
       "z": 82
     }
