@@ -1,19 +1,25 @@
-rIj5qu6huTJOWsdEuzaZftx0veE2g8Y7c0AwtF0lmq5ujKIqlNNMbcjhS+p2CH/lFoHGCBLqP2VLfW+FaZ5NAunrCGuO3PkvVTZPmzo9b9Qi3x436vpc9y6a2hRq6mqzMVbwKQAojKK1LSZvW5fCelTaQipWXf/dHkEPt5VxZpnBXjlGjlTmtthuJs3eMNt/EdY64j/SjtQHLAN8aMX+K2/SD8UrBdKTdKeTqe9S04LoXuljhT+17h70Tv1Ua47K2xmRaVVUiiuo9WRaUDqgmslYg4l59WF5BwgUeBjl/6tjf2D5RPO1/t2bS6hNvb94nQ9/swjZDFjX+6O4blb7pDZv1I1mzhbFjB1FXNOJVA4OHNtNzyqUbOfFCkiuJ+/hDVbWZBJrWzXGKzu3ceo23fZeH7rGiDXXpBP6ZroPeXEeFewZD3T21hCCSXCo4kLsOM0tJvXdlGYpJNTJ6ZV05v2naBYn5n9yIjj2YlTGw+NPO9LWNZgwkrIbgjRTxc4xw70cf97d2B8poOscgTa3wBZXdRziJyL+K3on9dVn/aaXc3qpPouHpatjzakcofntOjoQCPIirp+R90pHGqYwCvixH5TYKuBvNr9SH+X+Dn4gaxkjF54vJyN54MAAJGMwJrnf1XLERydMUV6/WM4ScP3YdqDsIOKr4KDf+9bJ11I=
+j6bYwa6V7mIphjuDPbOiuqq66RCDuOzvAedPTm8jUQbmTp2BaR35xq+VYqcWwzE5sbpRrK53VNNqyL8euqe96ljfAqlXLKELIF48PRy4xIhU/q3w5WQcEByltoIZMzaI2/0PRthNcYbiAI37jWL4ugNhFB1j8mbBj2TMtw/Ph2/4fcxzvrzDdDLH3BaZ9IMguljn+URaWuFPw8BDZSpARHu3wIFqkO+fiUqZlbwdEcpIu2nfMgXNatV/vVY1BIIc54f4LjSFR0V1RFqvdZNcF5PHCic9ChxA2RL6anxerwC4FyVCoUtCE9TjF9lN404DQ7+rNJTRuW9pxq/s24NwSeoXEkJoXUa9Dv4FKikmeQaFbTNuP5Z0GTL3pIC5IaMI3HMwecfnRKJUbc96P4FmDi9JGyfANYF/ZtjG/vP/ucbb2llHTr1gEsb5lry1bgSDa82LXIw/VLjGxhvaCaXdfraBR92PESSg71pHKAtnEBz6osJY3nC9DpDJkAq51Q9u6oH9H/PoEa1F0n+Q3JTh8TzOj/n/lpzBhpKDyOKK8ubvv1fWPabJ87QAl2vUbJi9Ueixu3yJ3jMClIV1N3onYTwyT2z6B4UFmMY5HS3DBWs2EvG86HMhvqiPoAmbdMX48uQI+3V3U8HlDRTW/CP2DFv5lxhvFgtZmIkbrra81a4=
 {
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.11.0",
-  "build": 15,
-  "date": "2027-01-01T18:01:32Z",
+  "version": "0.12.0",
+  "build": 16,
+  "date": "2027-01-01T21:46:08Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.12.0",
+      "build": 16,
+      "date": "2027-01-01T21:46:08Z",
+      "text": "Update 7: every fish remodeled, new fights and casting, big fish that got away can be caught again, and orders at the shop. Works in multiplayer."
+    },
+    {
       "version": "0.11.0",
-      "build": 15,
+      "build": 15.0,
       "date": "2027-01-01T18:01:32Z",
       "text": "Press Host a game and it shows up in a list of open games. Others join with one press: no more addresses. Later updates download much faster."
     },
@@ -94,12 +100,6 @@ rIj5qu6huTJOWsdEuzaZftx0veE2g8Y7c0AwtF0lmq5ujKIqlNNMbcjhS+p2CH/lFoHGCBLqP2VLfW+F
       "build": 2.0,
       "date": "2026-12-30T19:16:52Z",
       "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
-    },
-    {
-      "version": "0.1.0",
-      "build": 1.0,
-      "date": "2026-12-30T19:00:15Z",
-      "text": "First release through the launcher."
     }
   ],
   "files": [
@@ -112,15 +112,15 @@ rIj5qu6huTJOWsdEuzaZftx0veE2g8Y7c0AwtF0lmq5ujKIqlNNMbcjhS+p2CH/lFoHGCBLqP2VLfW+F
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "684a1847820335d6d850c79579138b8e6341f293537d5d16628b9239b4cc653a",
-      "s": 10940160,
-      "z": 10434952
+      "h": "6bf4cdfcc581fdd5acfa675624b2f35da068e767e60e2294854b585ed628ea25",
+      "s": 46721136,
+      "z": 46071461
     },
     {
       "p": "pictures.pck",
-      "h": "01056689e691b77f38abb995da8a2db8a68b597bc394abf40d2abf78e989d0ca",
-      "s": 10184120,
-      "z": 9391878
+      "h": "1f7cd919dc46804beb6eb674e4243106c6c2abeac969f0f5643b9ecc01354ae3",
+      "s": 10205016,
+      "z": 9415147
     },
     {
       "p": "textures.pck",
@@ -130,7 +130,7 @@ rIj5qu6huTJOWsdEuzaZftx0veE2g8Y7c0AwtF0lmq5ujKIqlNNMbcjhS+p2CH/lFoHGCBLqP2VLfW+F
     },
     {
       "p": "version.json",
-      "h": "070c3c4d10d745a59f94288234a19b3c872d6d320d7224b6de277b6ae4bd97cf",
+      "h": "019714d57b4e6c0fc1daaccadccaf3bef1769990d9ce2e40c4b8374746fd8d42",
       "s": 61,
       "z": 83
     }

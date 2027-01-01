@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.11.0",
-  "build": 15,
-  "date": "2027-01-01T18:01:32Z",
+  "version": "0.12.0",
+  "build": 16,
+  "date": "2027-01-01T21:46:08Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.12.0",
+      "build": 16,
+      "date": "2027-01-01T21:46:08Z",
+      "text": "Update 7: every fish remodeled, new fights and casting, big fish that got away can be caught again, and orders at the shop. Works in multiplayer."
+    },
+    {
       "version": "0.11.0",
-      "build": 15,
+      "build": 15.0,
       "date": "2027-01-01T18:01:32Z",
       "text": "Press Host a game and it shows up in a list of open games. Others join with one press: no more addresses. Later updates download much faster."
     },
@@ -93,12 +99,6 @@
       "build": 2.0,
       "date": "2026-12-30T19:16:52Z",
       "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
-    },
-    {
-      "version": "0.1.0",
-      "build": 1.0,
-      "date": "2026-12-30T19:00:15Z",
-      "text": "First release through the launcher."
     }
   ],
   "files": [
@@ -111,15 +111,15 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "684a1847820335d6d850c79579138b8e6341f293537d5d16628b9239b4cc653a",
-      "s": 10940160,
-      "z": 10434952
+      "h": "6bf4cdfcc581fdd5acfa675624b2f35da068e767e60e2294854b585ed628ea25",
+      "s": 46721136,
+      "z": 46071461
     },
     {
       "p": "pictures.pck",
-      "h": "01056689e691b77f38abb995da8a2db8a68b597bc394abf40d2abf78e989d0ca",
-      "s": 10184120,
-      "z": 9391878
+      "h": "1f7cd919dc46804beb6eb674e4243106c6c2abeac969f0f5643b9ecc01354ae3",
+      "s": 10205016,
+      "z": 9415147
     },
     {
       "p": "textures.pck",
@@ -129,7 +129,7 @@
     },
     {
       "p": "version.json",
-      "h": "070c3c4d10d745a59f94288234a19b3c872d6d320d7224b6de277b6ae4bd97cf",
+      "h": "019714d57b4e6c0fc1daaccadccaf3bef1769990d9ce2e40c4b8374746fd8d42",
       "s": 61,
       "z": 83
     }
