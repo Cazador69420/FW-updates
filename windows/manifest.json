@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.8.0",
-  "build": 11,
-  "date": "2027-01-01T01:27:09Z",
+  "version": "0.8.1",
+  "build": 12,
+  "date": "2027-01-01T03:23:45Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.8.1",
+      "build": 12,
+      "date": "2027-01-01T03:23:45Z",
+      "text": "Hold up a fish for your friends to see: press Tab, open your livewell and choose Hold it up."
+    },
+    {
       "version": "0.8.0",
-      "build": 11,
+      "build": 11.0,
       "date": "2027-01-01T01:27:09Z",
       "text": "Trade with a friend: walk up to them and press E to give or swap fish, bait, lures, hooks, leader, spare rods, reels and line, rakes and finders."
     },
@@ -87,13 +93,13 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "9d1c5fd316e1649ad3af8466471bbd6253edc98ab35be53907277393dfd8e648",
-      "s": 18563164,
-      "z": 17424754
+      "h": "dd134f0e3123a9c96dc3d593797971fb525e359c3943b1067757dbb9063fe8b3",
+      "s": 18565676,
+      "z": 17420638
     },
     {
       "p": "version.json",
-      "h": "374b0bb3d696f8303998355c8238e6f8508ea6c5978261520a15ede2549e18e8",
+      "h": "a6820436e03316942675fcffa91f4d191fed4a5274d90ef5477dafdf2eef62cf",
       "s": 60,
       "z": 82
     }

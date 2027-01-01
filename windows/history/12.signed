@@ -1,0 +1,108 @@
+MHz3wzfMbO48WR3dGYFCkguyqIJNkJg9EJYGOrQX3AMt4Qrenv3xXXa1f3RbiDUKQDqQ78Wr0AuFdcxaZyRhtxAzEmrTHZ6umGMwPnjf9JA8jltG/0JGo4O2wKLzvoJwYUJg19kjSM/3s2s3MubGelirdImCqBrvMKfJqZT6K6yS986ip6mUip1TuKBXo7yG/j8KY25nnbscjM6poR8i23UXopBhmBF5kuL1QsV7P78785XFQx1h+xx/D8chxLDHzpvlXVgISnsUpvg1iCcP3Nl46maGl6zHwir90oedzQyISbREJwZm16u8UMJbD2+VjTX3WPexzub3p/8UbKlF67wTGKgV/p97MlldwK48LSnX2RsYPM802Hdm88brdJibz9YtiSpR8kOIbSJh3YUfvpWqRmwME4fJ2KRF3MnKxrHPxhiFvauRTFTXb/tedlvkges8houICSUJVDISef9LNUQZGRBWPTCBIk9AQIvzSWex5SpXOtAdJ7DX851HwlRT8hEVHjJpPK0m2hR79Ehq23K+8aZ0xzKkaXck20GPPkzvs7tmyTkJwKz1R68zXCoiWk0k0ak3i0Mha7nDR1b64Br4iZEChbm3tjLcpNx/q/Be3V7PciyjOu2NxGTBxiLMAZtm4YT3OkWH02ZmxhhTgMgc4qurgpWyBGudZzabnsQ=
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.8.1",
+  "build": 12,
+  "date": "2027-01-01T03:23:45Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.8.1",
+      "build": 12,
+      "date": "2027-01-01T03:23:45Z",
+      "text": "Hold up a fish for your friends to see: press Tab, open your livewell and choose Hold it up."
+    },
+    {
+      "version": "0.8.0",
+      "build": 11.0,
+      "date": "2027-01-01T01:27:09Z",
+      "text": "Trade with a friend: walk up to them and press E to give or swap fish, bait, lures, hooks, leader, spare rods, reels and line, rakes and finders."
+    },
+    {
+      "version": "0.7.2",
+      "build": 10.0,
+      "date": "2027-01-01T00:55:00Z",
+      "text": "A friend's aquarium now marks every fish you haven't caught yet, and can show only those."
+    },
+    {
+      "version": "0.7.1",
+      "build": 9.0,
+      "date": "2027-01-01T00:35:38Z",
+      "text": "Fish from each other's boats: pull up alongside a friend and press E to go aboard, or pick their boat on the Play with friends page."
+    },
+    {
+      "version": "0.7.0",
+      "build": 8.0,
+      "date": "2027-01-01T00:23:17Z",
+      "text": "Friends now share one bank, and you can visit each other's aquariums at the aquarium hall. Your own money stays safe in your own save."
+    },
+    {
+      "version": "0.6.1",
+      "build": 7.0,
+      "date": "2026-12-31T23:36:26Z",
+      "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
+    },
+    {
+      "version": "0.6.0",
+      "build": 6.0,
+      "date": "2026-12-30T22:50:46Z",
+      "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
+    },
+    {
+      "version": "0.5.0",
+      "build": 5.0,
+      "date": "2026-12-30T22:15:02Z",
+      "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
+    },
+    {
+      "version": "0.4.0",
+      "build": 4.0,
+      "date": "2026-12-30T20:31:09Z",
+      "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
+    },
+    {
+      "version": "0.3.0",
+      "build": 3.0,
+      "date": "2026-12-30T19:21:03Z",
+      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
+    },
+    {
+      "version": "0.2.0",
+      "build": 2.0,
+      "date": "2026-12-30T19:16:52Z",
+      "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
+    },
+    {
+      "version": "0.1.0",
+      "build": 1.0,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "dd134f0e3123a9c96dc3d593797971fb525e359c3943b1067757dbb9063fe8b3",
+      "s": 18565676,
+      "z": 17420638
+    },
+    {
+      "p": "version.json",
+      "h": "a6820436e03316942675fcffa91f4d191fed4a5274d90ef5477dafdf2eef62cf",
+      "s": 60,
+      "z": 82
+    }
+  ]
+}
