@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.7.2",
-  "build": 10,
-  "date": "2027-01-01T00:55:00Z",
+  "version": "0.8.0",
+  "build": 11,
+  "date": "2027-01-01T01:27:09Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.8.0",
+      "build": 11,
+      "date": "2027-01-01T01:27:09Z",
+      "text": "Trade with a friend: walk up to them and press E to give or swap fish, bait, lures, hooks, leader, spare rods, reels and line, rakes and finders."
+    },
+    {
       "version": "0.7.2",
-      "build": 10,
+      "build": 10.0,
       "date": "2027-01-01T00:55:00Z",
       "text": "A friend's aquarium now marks every fish you haven't caught yet, and can show only those."
     },
@@ -81,13 +87,13 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "2e8e990f0ec72963bdc2e610ff4c31f4247e3c701a6aa490e65dfa6f420940a5",
-      "s": 18547968,
-      "z": 17406514
+      "h": "9d1c5fd316e1649ad3af8466471bbd6253edc98ab35be53907277393dfd8e648",
+      "s": 18563164,
+      "z": 17424754
     },
     {
       "p": "version.json",
-      "h": "14ab28480ca63f987336c2b5672ac656aad9f85d1e7e5a8355f131574df1a14f",
+      "h": "374b0bb3d696f8303998355c8238e6f8508ea6c5978261520a15ede2549e18e8",
       "s": 60,
       "z": 82
     }
