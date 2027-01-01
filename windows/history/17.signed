@@ -1,0 +1,138 @@
+O6JIJIVci68/jjMl16BaR2JfSIaqiQsQbzOen2wV4TJeKpsCdhniET8jcsTkKDe4oRkzZwDbfCImENrO0AmLNeq4r5TdgiAQESltsbTDsdkye1QIqbQ6L5xUio3X753XVr0TfrsVqN7GBESNXVEbgVPax0kjSxHn9W2hgG9bxRO3d2HGzEaxXC7/wrpJXsa+5wseAOCSX/WA3QnCATC2o3KWaoWg5WxB+PJkBSxhrmmU3XZ3Vu9oMQfhXnQFtQq6n3Val7K/7XOm+aKd3ESlVET+TvXnW1H9voJr3wnttl95vh0Y+6Yh1SjQkTwg9Pl8OXGwEDZ/OBrjUaifxc66x2/Mi9FFk7lZRPmfLiaRtRukEeEMc5IwVi1FnXIOTjhdP0Q0d6+SugFDP5uRgOUptBXkdtOcYqhY7nVyRLs/o5ZYdmMSkmcLiFhEL3WLSspzKNj8nTLliladigs9BRPC2G8UrTzLdUmPT7I0wHpCOGUkqqkgnXHg5w4WOn06Sa1B6ePadUqgWJFsXzQZjXurPh87N2V5boHHZQC2n6szcgH1bZUKD7fg2ZqGuxBdLm5QWspcBEay7wmvxImE5ajSKFNKJyyVx+uDSYkM/zGNg4qVKAMMgXXm4V2D2zupndXjZ7rd09ZIaWZmDW900i/KmtwEZcCvSNMl0bt2aDS5qVo=
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.13.0",
+  "build": 17,
+  "date": "2027-01-01T22:30:08Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.13.0",
+      "build": 17,
+      "date": "2027-01-01T22:30:08Z",
+      "text": "Update 8: diving and spearfishing, new graphics, boats you can walk around on, new reels and rods, and remodeled floats and weights. Friends can see you dive."
+    },
+    {
+      "version": "0.12.0",
+      "build": 16.0,
+      "date": "2027-01-01T21:46:08Z",
+      "text": "Update 7: every fish remodeled, new fights and casting, big fish that got away can be caught again, and orders at the shop. Works in multiplayer."
+    },
+    {
+      "version": "0.11.0",
+      "build": 15.0,
+      "date": "2027-01-01T18:01:32Z",
+      "text": "Press Host a game and it shows up in a list of open games. Others join with one press: no more addresses. Later updates download much faster."
+    },
+    {
+      "version": "0.10.0",
+      "build": 14.0,
+      "date": "2027-01-01T17:23:12Z",
+      "text": "New surfaces: sand, rock, wood, paint and cloth have real texture and depth. Surface depth is in Settings."
+    },
+    {
+      "version": "0.9.0",
+      "build": 13.0,
+      "date": "2027-01-01T06:37:38Z",
+      "text": "New water, fish that swim around docks, boats and rocks, line that follows your bait down, and a gauge for the line left on your reel."
+    },
+    {
+      "version": "0.8.1",
+      "build": 12.0,
+      "date": "2027-01-01T03:23:45Z",
+      "text": "Hold up a fish for your friends to see: press Tab, open your livewell and choose Hold it up."
+    },
+    {
+      "version": "0.8.0",
+      "build": 11.0,
+      "date": "2027-01-01T01:27:09Z",
+      "text": "Trade with a friend: walk up to them and press E to give or swap fish, bait, lures, hooks, leader, spare rods, reels and line, rakes and finders."
+    },
+    {
+      "version": "0.7.2",
+      "build": 10.0,
+      "date": "2027-01-01T00:55:00Z",
+      "text": "A friend's aquarium now marks every fish you haven't caught yet, and can show only those."
+    },
+    {
+      "version": "0.7.1",
+      "build": 9.0,
+      "date": "2027-01-01T00:35:38Z",
+      "text": "Fish from each other's boats: pull up alongside a friend and press E to go aboard, or pick their boat on the Play with friends page."
+    },
+    {
+      "version": "0.7.0",
+      "build": 8.0,
+      "date": "2027-01-01T00:23:17Z",
+      "text": "Friends now share one bank, and you can visit each other's aquariums at the aquarium hall. Your own money stays safe in your own save."
+    },
+    {
+      "version": "0.6.1",
+      "build": 7.0,
+      "date": "2026-12-31T23:36:26Z",
+      "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
+    },
+    {
+      "version": "0.6.0",
+      "build": 6.0,
+      "date": "2026-12-30T22:50:46Z",
+      "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
+    },
+    {
+      "version": "0.5.0",
+      "build": 5.0,
+      "date": "2026-12-30T22:15:02Z",
+      "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
+    },
+    {
+      "version": "0.4.0",
+      "build": 4.0,
+      "date": "2026-12-30T20:31:09Z",
+      "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
+    },
+    {
+      "version": "0.3.0",
+      "build": 3.0,
+      "date": "2026-12-30T19:21:03Z",
+      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "9eb24bff2db9826ec5a7fba824b59859bac7c67fefdeb61909650dd892061ed5",
+      "s": 76447884,
+      "z": 75556197
+    },
+    {
+      "p": "pictures.pck",
+      "h": "86654f2e1d92f6bd1c9f29bfc6c23eeb13f8ffac69d149f871c68cdc61d644c7",
+      "s": 10585572,
+      "z": 9808302
+    },
+    {
+      "p": "textures.pck",
+      "h": "5d3a727a20c85e1a68cfd2e1ab9d40949aa2f00e6167761e0c26834ba701837c",
+      "s": 87945344,
+      "z": 74777804
+    },
+    {
+      "p": "version.json",
+      "h": "f75cd30e14ec77388fe030b9d0bb2f9b1951144086a6b5c6624147d7754bd6ee",
+      "s": 61,
+      "z": 83
+    }
+  ]
+}
