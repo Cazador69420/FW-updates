@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.9.0",
-  "build": 13,
-  "date": "2027-01-01T06:37:38Z",
+  "version": "0.10.0",
+  "build": 14,
+  "date": "2027-01-01T17:23:12Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.10.0",
+      "build": 14,
+      "date": "2027-01-01T17:23:12Z",
+      "text": "New surfaces: sand, rock, wood, paint and cloth have real texture and depth. Surface depth is in Settings."
+    },
+    {
       "version": "0.9.0",
-      "build": 13,
+      "build": 13.0,
       "date": "2027-01-01T06:37:38Z",
       "text": "New water, fish that swim around docks, boats and rocks, line that follows your bait down, and a gauge for the line left on your reel."
     },
@@ -99,15 +105,15 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "6598e52d2245d45690d78ff8fcfbb4d39f47823652ddaf9bb574b5d199ec6bab",
-      "s": 18675696,
-      "z": 17518113
+      "h": "d091bb2770d19e19ba21d2dc7a1878e53efdeaab69f12a5105049d01b2937cab",
+      "s": 67285156,
+      "z": 59580125
     },
     {
       "p": "version.json",
-      "h": "ecf5ca297d0e2a5554a2b51cebe33d4676a9095aab1f37e0cb06f26ddcf25365",
-      "s": 60,
-      "z": 82
+      "h": "d708079d0d2662fd42d2ffada82d2ae4aac38a6a53995c6fe6eb31063d638184",
+      "s": 61,
+      "z": 83
     }
   ]
 }
