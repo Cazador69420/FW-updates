@@ -1,0 +1,84 @@
+MsHpDBPzzsSWSIecFReACMdZn9WaWgmSlYBs2wAf9/ugInwh+bJkFu3ttWp0Mzgt6R6LhC7UI0KUE+JhHltLU13jdb5i/04fureFRI389K00X2sfGCF4HV+MUh5GKTjfgJSxxdfwwUixDihBMXSF/XOlAwa/SY2W8ciMVe33yqRynUslTC70rrYbPJzy/W1epIrBOg11t8HHZY9qQET7N3JUxHRPcLu9YU5A1Q2yipT9DQVdh/RtqN8cOHYpNgti+DEegu6PdtXllDFOk8s9kZTgImIip2x2Y2o4IwCHibBan+OnHHCiagDbK5/afDZ/SZa2Q/8/Kr8VPG3QMbQFVK2CTUwFGqT29wFQ/O9bz/8ZuO1erjl5AQtSn41RD7BiLz9cnW4Jgr4RBNuLe5WENnOFtxeVnKiyu7E1NqUt8M56R1z89NToyK87i8+Xui3dL5rsxlMBUNAjkwqeJcyj/KaHh60r5i3XYFrxnwWVjo7nkkvVQQamWpFEU/TsQ7oKNsxF8Ky7MsGpODjg+5C2AXswnz5VX178mpBJKkGVEdNJUgBX4PdhyQ8bLWmkSkjanj6ktXV7GehKYGpZ+6wSNoOuKPXhhY0oIiOfz1n+zuhFHcC0UfYCZ3DaGUjoJcZ3ktaFAmEZx3fWA8I/7wSuiuSRLi6B4wb54k37fJPgjm0=
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.7.0",
+  "build": 8,
+  "date": "2027-01-01T00:23:17Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.7.0",
+      "build": 8,
+      "date": "2027-01-01T00:23:17Z",
+      "text": "Friends now share one bank, and you can visit each other's aquariums at the aquarium hall. Your own money stays safe in your own save."
+    },
+    {
+      "version": "0.6.1",
+      "build": 7.0,
+      "date": "2026-12-31T23:36:26Z",
+      "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
+    },
+    {
+      "version": "0.6.0",
+      "build": 6.0,
+      "date": "2026-12-30T22:50:46Z",
+      "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
+    },
+    {
+      "version": "0.5.0",
+      "build": 5.0,
+      "date": "2026-12-30T22:15:02Z",
+      "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
+    },
+    {
+      "version": "0.4.0",
+      "build": 4.0,
+      "date": "2026-12-30T20:31:09Z",
+      "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
+    },
+    {
+      "version": "0.3.0",
+      "build": 3.0,
+      "date": "2026-12-30T19:21:03Z",
+      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
+    },
+    {
+      "version": "0.2.0",
+      "build": 2.0,
+      "date": "2026-12-30T19:16:52Z",
+      "text": "Cast by hand over the shoulder, sidearm or underhand. New sea charts with real depths, and spare rods, reels and lines for your crew."
+    },
+    {
+      "version": "0.1.0",
+      "build": 1.0,
+      "date": "2026-12-30T19:00:15Z",
+      "text": "First release through the launcher."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "51c5142877eb7de2bcaedb133046444a3310f58a0ad5bac8fc088180e831ab38",
+      "s": 18545760,
+      "z": 17403659
+    },
+    {
+      "p": "version.json",
+      "h": "4466093496f92049d0127c26601e58325985b4815d18421fa4f34969e572b456",
+      "s": 59,
+      "z": 81
+    }
+  ]
+}

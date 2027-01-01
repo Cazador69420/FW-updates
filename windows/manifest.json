@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.6.1",
-  "build": 7,
-  "date": "2026-12-31T23:36:26Z",
+  "version": "0.7.0",
+  "build": 8,
+  "date": "2027-01-01T00:23:17Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.7.0",
+      "build": 8,
+      "date": "2027-01-01T00:23:17Z",
+      "text": "Friends now share one bank, and you can visit each other's aquariums at the aquarium hall. Your own money stays safe in your own save."
+    },
+    {
       "version": "0.6.1",
-      "build": 7,
+      "build": 7.0,
       "date": "2026-12-31T23:36:26Z",
       "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
     },
@@ -63,13 +69,13 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "69fd2b843cf9e009f3d588f66a489795dd1d84e7a6f6c84814653f2be097ae39",
-      "s": 18540544,
-      "z": 17397404
+      "h": "51c5142877eb7de2bcaedb133046444a3310f58a0ad5bac8fc088180e831ab38",
+      "s": 18545760,
+      "z": 17403659
     },
     {
       "p": "version.json",
-      "h": "184e495779b7591d5e70cdb50505be72aa1476dcc973618587c0203522cd06d0",
+      "h": "4466093496f92049d0127c26601e58325985b4815d18421fa4f34969e572b456",
       "s": 59,
       "z": 81
     }
