@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.13.1",
-  "build": 19,
-  "date": "2027-01-02T01:27:50Z",
+  "version": "0.14.0",
+  "build": 20,
+  "date": "2027-01-02T03:17:18Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.14.0",
+      "build": 20,
+      "date": "2027-01-02T03:17:18Z",
+      "text": "Update 9 with friends: the river and a kayak, steer while a friend fights a fish, gaff and net each other's fish, pranks and photos together, trade nets, pots and diving gear, and boats with whole motors."
+    },
+    {
       "version": "0.13.1",
-      "build": 19,
+      "build": 19.0,
       "date": "2027-01-02T01:27:50Z",
       "text": "Friends can join whatever their routers do: when a direct connection gets no answer, the game connects you through the list of open games."
     },
@@ -93,12 +99,6 @@
       "build": 6.0,
       "date": "2026-12-30T22:50:46Z",
       "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
-    },
-    {
-      "version": "0.5.0",
-      "build": 5.0,
-      "date": "2026-12-30T22:15:02Z",
-      "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
     }
   ],
   "files": [
@@ -111,15 +111,15 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "8a4b96961ed3697f62d5381ff0aa689a39e935c5b4513928fca4a3efcd8d7248",
-      "s": 76452664,
-      "z": 75557980
+      "h": "c4fb435ba9ecabd23532002512ce6461f2cb75274417d23cf35120a1f43b5b13",
+      "s": 82351564,
+      "z": 81323807
     },
     {
       "p": "pictures.pck",
-      "h": "86654f2e1d92f6bd1c9f29bfc6c23eeb13f8ffac69d149f871c68cdc61d644c7",
-      "s": 10585572,
-      "z": 9808302
+      "h": "7e9ace2d5de2afd3f70bda0fe29c29eafce83956fc765503f0c10adb794d1442",
+      "s": 11278188,
+      "z": 10407819
     },
     {
       "p": "textures.pck",
@@ -129,7 +129,7 @@
     },
     {
       "p": "version.json",
-      "h": "1b7cb9517c8cff00f730e4e60b42efd9d1c3b84052d94c51f33274a2a73fdaaa",
+      "h": "5af192c11c2fdb34a93e744d149e0b5359d9fe0995c5860f37f60c94cbad7a56",
       "s": 61,
       "z": 83
     }
