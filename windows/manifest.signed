@@ -1,19 +1,31 @@
-O6JIJIVci68/jjMl16BaR2JfSIaqiQsQbzOen2wV4TJeKpsCdhniET8jcsTkKDe4oRkzZwDbfCImENrO0AmLNeq4r5TdgiAQESltsbTDsdkye1QIqbQ6L5xUio3X753XVr0TfrsVqN7GBESNXVEbgVPax0kjSxHn9W2hgG9bxRO3d2HGzEaxXC7/wrpJXsa+5wseAOCSX/WA3QnCATC2o3KWaoWg5WxB+PJkBSxhrmmU3XZ3Vu9oMQfhXnQFtQq6n3Val7K/7XOm+aKd3ESlVET+TvXnW1H9voJr3wnttl95vh0Y+6Yh1SjQkTwg9Pl8OXGwEDZ/OBrjUaifxc66x2/Mi9FFk7lZRPmfLiaRtRukEeEMc5IwVi1FnXIOTjhdP0Q0d6+SugFDP5uRgOUptBXkdtOcYqhY7nVyRLs/o5ZYdmMSkmcLiFhEL3WLSspzKNj8nTLliladigs9BRPC2G8UrTzLdUmPT7I0wHpCOGUkqqkgnXHg5w4WOn06Sa1B6ePadUqgWJFsXzQZjXurPh87N2V5boHHZQC2n6szcgH1bZUKD7fg2ZqGuxBdLm5QWspcBEay7wmvxImE5ajSKFNKJyyVx+uDSYkM/zGNg4qVKAMMgXXm4V2D2zupndXjZ7rd09ZIaWZmDW900i/KmtwEZcCvSNMl0bt2aDS5qVo=
+nU1QyV/9vXiu9B9mGu6g5P/MUq27FJh0S3AXjhsiVqs0mHWta4CLLODcSUM+KD+A/mZAMcahuhxi3yUNmtyoyxRTbzzjSObQM3tcjmXg24CeG8BKLwL8LRNVNplyEqIDhW8xmkOzXWm+qiDgEYyjZz7+kki/VClSaSg3NkXJW9l3L5sm2J4B2ERE3Uyie/zfWBeWYZ6GqFGKhf1tbW+p72CFL7ibN4qj/BqvfccQOqIos8www9Dm6Kc3WrNePVTnzoy602/9j9YOLY/rXehbdR46v1Bx09UFj0oZtuiCBgXDDZUWwVa1az6naIkPgthRroEXEZPyzaf3fs6yDZU3zHc/Mne4I6PsaJT0zJ0u5lkkk8Iy6SLlj728wiZt7lViLsL+diLDpLTfxBSjxUrURkvjjLQfd4lBnk1tjRocmxnkYXgOXjaan1Y7HPIt3PopdJk+7Emgwj/miEpikatsmeWjZxTw2Uf1NI3kCtmme5ED/iEudK4Rqi5iGiepqlhWE0Y7dBrdAadeKrROazm0ngQ4Elx36WidJp5JiI/HrhgzVDpKnNrl6I8FLQ9Tktj7SdqxDuguCm8hl16SxqQ1Dd6CGuD33Vhnld8nW4n8RvH9yDdPKpHO9U/0eK29VawepDEowDf+ia7Bd4pl40cu3E8rYyd5H37Qvlpr9Xd/8J8=
 {
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.13.0",
-  "build": 17,
-  "date": "2027-01-01T22:30:08Z",
+  "version": "0.13.1",
+  "build": 19,
+  "date": "2027-01-02T01:27:50Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.13.1",
+      "build": 19,
+      "date": "2027-01-02T01:27:50Z",
+      "text": "Friends can join whatever their routers do: when a direct connection gets no answer, the game connects you through the list of open games."
+    },
+    {
+      "version": "0.13.1",
+      "build": 18.0,
+      "date": "2027-01-02T01:22:12Z",
+      "text": "Friends can join whatever their routers do: when a direct connection gets no answer, the game connects you through the list of open games."
+    },
+    {
       "version": "0.13.0",
-      "build": 17,
+      "build": 17.0,
       "date": "2027-01-01T22:30:08Z",
       "text": "Update 8: diving and spearfishing, new graphics, boats you can walk around on, new reels and rods, and remodeled floats and weights. Friends can see you dive."
     },
@@ -88,18 +100,6 @@ O6JIJIVci68/jjMl16BaR2JfSIaqiQsQbzOen2wV4TJeKpsCdhniET8jcsTkKDe4oRkzZwDbfCImENrO
       "build": 5.0,
       "date": "2026-12-30T22:15:02Z",
       "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
-    },
-    {
-      "version": "0.4.0",
-      "build": 4.0,
-      "date": "2026-12-30T20:31:09Z",
-      "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
-    },
-    {
-      "version": "0.3.0",
-      "build": 3.0,
-      "date": "2026-12-30T19:21:03Z",
-      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
     }
   ],
   "files": [
@@ -112,9 +112,9 @@ O6JIJIVci68/jjMl16BaR2JfSIaqiQsQbzOen2wV4TJeKpsCdhniET8jcsTkKDe4oRkzZwDbfCImENrO
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "9eb24bff2db9826ec5a7fba824b59859bac7c67fefdeb61909650dd892061ed5",
-      "s": 76447884,
-      "z": 75556197
+      "h": "8a4b96961ed3697f62d5381ff0aa689a39e935c5b4513928fca4a3efcd8d7248",
+      "s": 76452664,
+      "z": 75557980
     },
     {
       "p": "pictures.pck",
@@ -130,7 +130,7 @@ O6JIJIVci68/jjMl16BaR2JfSIaqiQsQbzOen2wV4TJeKpsCdhniET8jcsTkKDe4oRkzZwDbfCImENrO
     },
     {
       "p": "version.json",
-      "h": "f75cd30e14ec77388fe030b9d0bb2f9b1951144086a6b5c6624147d7754bd6ee",
+      "h": "1b7cb9517c8cff00f730e4e60b42efd9d1c3b84052d94c51f33274a2a73fdaaa",
       "s": 61,
       "z": 83
     }

@@ -2,17 +2,29 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.13.0",
-  "build": 17,
-  "date": "2027-01-01T22:30:08Z",
+  "version": "0.13.1",
+  "build": 19,
+  "date": "2027-01-02T01:27:50Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.13.1",
+      "build": 19,
+      "date": "2027-01-02T01:27:50Z",
+      "text": "Friends can join whatever their routers do: when a direct connection gets no answer, the game connects you through the list of open games."
+    },
+    {
+      "version": "0.13.1",
+      "build": 18.0,
+      "date": "2027-01-02T01:22:12Z",
+      "text": "Friends can join whatever their routers do: when a direct connection gets no answer, the game connects you through the list of open games."
+    },
+    {
       "version": "0.13.0",
-      "build": 17,
+      "build": 17.0,
       "date": "2027-01-01T22:30:08Z",
       "text": "Update 8: diving and spearfishing, new graphics, boats you can walk around on, new reels and rods, and remodeled floats and weights. Friends can see you dive."
     },
@@ -87,18 +99,6 @@
       "build": 5.0,
       "date": "2026-12-30T22:15:02Z",
       "text": "Depth finders and fish finders, fly fishing, and a green ping you can put on the chart. Riding with a friend, you can read their finder too."
-    },
-    {
-      "version": "0.4.0",
-      "build": 4.0,
-      "date": "2026-12-30T20:31:09Z",
-      "text": "Baits and lures behave like the real thing, with floats, weights and ready-made setups. Fish have proper mouths."
-    },
-    {
-      "version": "0.3.0",
-      "build": 3.0,
-      "date": "2026-12-30T19:21:03Z",
-      "text": "Play with friends: up to four of you in the same water, with rides on each other's boats. Choose Play with friends from the menu."
     }
   ],
   "files": [
@@ -111,9 +111,9 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "9eb24bff2db9826ec5a7fba824b59859bac7c67fefdeb61909650dd892061ed5",
-      "s": 76447884,
-      "z": 75556197
+      "h": "8a4b96961ed3697f62d5381ff0aa689a39e935c5b4513928fca4a3efcd8d7248",
+      "s": 76452664,
+      "z": 75557980
     },
     {
       "p": "pictures.pck",
@@ -129,7 +129,7 @@
     },
     {
       "p": "version.json",
-      "h": "f75cd30e14ec77388fe030b9d0bb2f9b1951144086a6b5c6624147d7754bd6ee",
+      "h": "1b7cb9517c8cff00f730e4e60b42efd9d1c3b84052d94c51f33274a2a73fdaaa",
       "s": 61,
       "z": 83
     }
