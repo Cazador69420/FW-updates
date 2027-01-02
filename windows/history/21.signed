@@ -1,0 +1,138 @@
+GL3FZkYov0tOs5t6R/INcaSoaH22OG2D3hboZBH6/fWHck83D6DK162IR8+MaUkiX892EaQmrjrZ/g/OZ9LKvQLdEE4lT6cJtUoZQJ6l7+Y9YRCtiPmLWlIp+XSAHwoTj9L2JYUPqYiiwELrC57sgIgKyae4BZuZfXmqdifxC6EwLkkwN5woIY0x0J5/uPWzgB7a0dGsoIpAVinj4/SZlWvJpwn/n0DNuK8XG6jQV0lx6yS7/LuasMBnZquiiciqPVjzAZIKj+/mwxiOw0xZJ3tqR8XcgyvY3/Mb28VA3FRQFGaB0WLBRM/4qLXlbaToIeiE+/cObrF4MyIcdLbsjONWNnQtsutjr71RZ8P84WKUXW9J7QqUwBxFf2rChlwH9QagkkjHohSM20cUjNf/ZPILOM2brVspzLEILg4a/2iPs/YGMK8jcLAxvYFxvrRUcdFNyqELNwvtcD8pzlB46gUdognhVuVZeR0SilshMlIyx39cPnx93Vm2Gvs9zO/crZQTxjknvx7Yxd/yGf4ZPM0spuHd7LB/ObhmUNmxcrRXllCumrj9st1ikia7+DKBAkg2UIAauZIvgZOTU31oRmDw7AaMBjL1jvra0ziCTW/AtQdsmWCoyeeLZYDwSPMVXr7yKhoghPgEz/70Ku/zw4VvXkWdwYkAyeSFpwqtZEY=
+{
+  "format": 1,
+  "product": "fishwhistle",
+  "platform": "windows",
+  "version": "0.15.0",
+  "build": 21,
+  "date": "2027-01-02T06:15:01Z",
+  "exe": "Fishwhistle.exe",
+  "args": [],
+  "min_launcher": 1,
+  "launcher": "launcher/FishwhistleLauncher-windows.zip",
+  "notes": [
+    {
+      "version": "0.15.0",
+      "build": 21,
+      "date": "2027-01-02T06:15:01Z",
+      "text": "Updates 10 and 11 with friends: dock animals, treasure maps, a scrapbook, odd things on the hook, new livewells, real-looking lines and leaders that your friends see too, and a rebuilt shop, dock and shoreline."
+    },
+    {
+      "version": "0.14.0",
+      "build": 20.0,
+      "date": "2027-01-02T03:17:18Z",
+      "text": "Update 9 with friends: the river and a kayak, steer while a friend fights a fish, gaff and net each other's fish, pranks and photos together, trade nets, pots and diving gear, and boats with whole motors."
+    },
+    {
+      "version": "0.13.1",
+      "build": 19.0,
+      "date": "2027-01-02T01:27:50Z",
+      "text": "Friends can join whatever their routers do: when a direct connection gets no answer, the game connects you through the list of open games."
+    },
+    {
+      "version": "0.13.1",
+      "build": 18.0,
+      "date": "2027-01-02T01:22:12Z",
+      "text": "Friends can join whatever their routers do: when a direct connection gets no answer, the game connects you through the list of open games."
+    },
+    {
+      "version": "0.13.0",
+      "build": 17.0,
+      "date": "2027-01-01T22:30:08Z",
+      "text": "Update 8: diving and spearfishing, new graphics, boats you can walk around on, new reels and rods, and remodeled floats and weights. Friends can see you dive."
+    },
+    {
+      "version": "0.12.0",
+      "build": 16.0,
+      "date": "2027-01-01T21:46:08Z",
+      "text": "Update 7: every fish remodeled, new fights and casting, big fish that got away can be caught again, and orders at the shop. Works in multiplayer."
+    },
+    {
+      "version": "0.11.0",
+      "build": 15.0,
+      "date": "2027-01-01T18:01:32Z",
+      "text": "Press Host a game and it shows up in a list of open games. Others join with one press: no more addresses. Later updates download much faster."
+    },
+    {
+      "version": "0.10.0",
+      "build": 14.0,
+      "date": "2027-01-01T17:23:12Z",
+      "text": "New surfaces: sand, rock, wood, paint and cloth have real texture and depth. Surface depth is in Settings."
+    },
+    {
+      "version": "0.9.0",
+      "build": 13.0,
+      "date": "2027-01-01T06:37:38Z",
+      "text": "New water, fish that swim around docks, boats and rocks, line that follows your bait down, and a gauge for the line left on your reel."
+    },
+    {
+      "version": "0.8.1",
+      "build": 12.0,
+      "date": "2027-01-01T03:23:45Z",
+      "text": "Hold up a fish for your friends to see: press Tab, open your livewell and choose Hold it up."
+    },
+    {
+      "version": "0.8.0",
+      "build": 11.0,
+      "date": "2027-01-01T01:27:09Z",
+      "text": "Trade with a friend: walk up to them and press E to give or swap fish, bait, lures, hooks, leader, spare rods, reels and line, rakes and finders."
+    },
+    {
+      "version": "0.7.2",
+      "build": 10.0,
+      "date": "2027-01-01T00:55:00Z",
+      "text": "A friend's aquarium now marks every fish you haven't caught yet, and can show only those."
+    },
+    {
+      "version": "0.7.1",
+      "build": 9.0,
+      "date": "2027-01-01T00:35:38Z",
+      "text": "Fish from each other's boats: pull up alongside a friend and press E to go aboard, or pick their boat on the Play with friends page."
+    },
+    {
+      "version": "0.7.0",
+      "build": 8.0,
+      "date": "2027-01-01T00:23:17Z",
+      "text": "Friends now share one bank, and you can visit each other's aquariums at the aquarium hall. Your own money stays safe in your own save."
+    },
+    {
+      "version": "0.6.1",
+      "build": 7.0,
+      "date": "2026-12-31T23:36:26Z",
+      "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
+    }
+  ],
+  "files": [
+    {
+      "p": "Fishwhistle.exe",
+      "h": "575413c156e8f7590c21d22e9645ca9cf834c9eee12592d32ea780abefeb80e2",
+      "s": 109127680,
+      "z": 36718361,
+      "x": true
+    },
+    {
+      "p": "Fishwhistle.pck",
+      "h": "b8f2b065cfc305be93b005bd2951b709ed98f723d844e88b78e67f400bde660a",
+      "s": 113801740,
+      "z": 112553943
+    },
+    {
+      "p": "pictures.pck",
+      "h": "3c72e354d8bb50af3efd25f8b5c8d832d15ea52cf71a12da73472991ee5594d6",
+      "s": 11395720,
+      "z": 10705634
+    },
+    {
+      "p": "textures.pck",
+      "h": "b395361e4f34e4c1a42b4a4e673c90c22a01a8e99a231a88e2380692917ca44a",
+      "s": 93539920,
+      "z": 79147447
+    },
+    {
+      "p": "version.json",
+      "h": "2503dea4fd1dfa86f0b34ba67a05365e7d8b8d8fdd4444cbcd06166bbc2a23fb",
+      "s": 61,
+      "z": 83
+    }
+  ]
+}

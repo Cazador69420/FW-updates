@@ -2,17 +2,23 @@
   "format": 1,
   "product": "fishwhistle",
   "platform": "windows",
-  "version": "0.14.0",
-  "build": 20,
-  "date": "2027-01-02T03:17:18Z",
+  "version": "0.15.0",
+  "build": 21,
+  "date": "2027-01-02T06:15:01Z",
   "exe": "Fishwhistle.exe",
   "args": [],
   "min_launcher": 1,
   "launcher": "launcher/FishwhistleLauncher-windows.zip",
   "notes": [
     {
+      "version": "0.15.0",
+      "build": 21,
+      "date": "2027-01-02T06:15:01Z",
+      "text": "Updates 10 and 11 with friends: dock animals, treasure maps, a scrapbook, odd things on the hook, new livewells, real-looking lines and leaders that your friends see too, and a rebuilt shop, dock and shoreline."
+    },
+    {
       "version": "0.14.0",
-      "build": 20,
+      "build": 20.0,
       "date": "2027-01-02T03:17:18Z",
       "text": "Update 9 with friends: the river and a kayak, steer while a friend fights a fish, gaff and net each other's fish, pranks and photos together, trade nets, pots and diving gear, and boats with whole motors."
     },
@@ -93,12 +99,6 @@
       "build": 7.0,
       "date": "2026-12-31T23:36:26Z",
       "text": "Join friends outside your home without changing your router: swap the addresses shown on the Play with friends page."
-    },
-    {
-      "version": "0.6.0",
-      "build": 6.0,
-      "date": "2026-12-30T22:50:46Z",
-      "text": "Aim a cast with a circle on the water, rake sand fleas on the beach, ready-made fly setups, top speed reeling when a fish is on, and less rain and fog."
     }
   ],
   "files": [
@@ -111,25 +111,25 @@
     },
     {
       "p": "Fishwhistle.pck",
-      "h": "c4fb435ba9ecabd23532002512ce6461f2cb75274417d23cf35120a1f43b5b13",
-      "s": 82351564,
-      "z": 81323807
+      "h": "b8f2b065cfc305be93b005bd2951b709ed98f723d844e88b78e67f400bde660a",
+      "s": 113801740,
+      "z": 112553943
     },
     {
       "p": "pictures.pck",
-      "h": "7e9ace2d5de2afd3f70bda0fe29c29eafce83956fc765503f0c10adb794d1442",
-      "s": 11278188,
-      "z": 10407819
+      "h": "3c72e354d8bb50af3efd25f8b5c8d832d15ea52cf71a12da73472991ee5594d6",
+      "s": 11395720,
+      "z": 10705634
     },
     {
       "p": "textures.pck",
-      "h": "5d3a727a20c85e1a68cfd2e1ab9d40949aa2f00e6167761e0c26834ba701837c",
-      "s": 87945344,
-      "z": 74777804
+      "h": "b395361e4f34e4c1a42b4a4e673c90c22a01a8e99a231a88e2380692917ca44a",
+      "s": 93539920,
+      "z": 79147447
     },
     {
       "p": "version.json",
-      "h": "5af192c11c2fdb34a93e744d149e0b5359d9fe0995c5860f37f60c94cbad7a56",
+      "h": "2503dea4fd1dfa86f0b34ba67a05365e7d8b8d8fdd4444cbcd06166bbc2a23fb",
       "s": 61,
       "z": 83
     }
